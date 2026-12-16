@@ -15,7 +15,6 @@ By exporting data directly from the Automatic Call Distributor (ACD), The Depart
 ![Split Skill Stats](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Split%20SKill%20Stats.png)
 
 <BR>
-<BR>
 <h1 align="center">Additional Links</h1>
 
 <h1 align="center">
