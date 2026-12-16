@@ -13,3 +13,11 @@ The subscription management report is a massive report. While the report feature
 By exporting data directly from the Automatic Call Distributor (ACD), The Department Stats by Skill report shows the department's performance stats by country and then broken out by skill. Each skill shows data relative to the country and week ending selections from the available slicers.
 
 ![Split Skill Stats](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Split%20SKill%20Stats.png)
+
+<BR>
+<BR>
+<h1 align="center">Additional Links</h1>
+
+<h1 align="center">
+ <a href="https://github.com/Reporting-Analytics-Professional/Dashboards">Dashboards</a>  <a href="https://github.com/Reporting-Analytics-Professional/Templates">Templates</a>  <a href="https://github.com/Reporting-Analytics-Professional/Presentations">Presentations</a> 
+</h1>
