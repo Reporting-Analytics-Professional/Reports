@@ -6,7 +6,7 @@ The subscription management report is a massive report. While the report feature
 
 | Subscription Management | High-Level |
 |--- | --- |
-|  ![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg) | The High-Level version of this report relies on the GETPIVOTDATA excel function in additional to UNIQUE and Filter.   ![Subscription Management Report](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/SM%20High-Level.jpg) |
+| ![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg) | The High-Level version of this report relies on the GETPIVOTDATA excel function in additional to UNIQUE and Filter.  ![Subscription Management Report](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/SM%20High-Level.jpg) |
 
 ### Department Stats by Skill
 
@@ -18,5 +18,8 @@ By exporting data directly from the Automatic Call Distributor (ACD), The Depart
 <h1 align="center">Additional Links</h1>
 
 <h1 align="center">
- <a href="https://github.com/Reporting-Analytics-Professional/Dashboards">Dashboards</a>  <a href="https://github.com/Reporting-Analytics-Professional/Templates">Templates</a>  <a href="https://github.com/Reporting-Analytics-Professional/Presentations">Presentations</a> 
+<a href="https://github.com/Reporting-Analytics-Professional/Reporting-Analytics-Professional">Bio</a> 
+<a href="https://github.com/Reporting-Analytics-Professional/Dashboards">Dashboards</a>  
+<a href="https://github.com/Reporting-Analytics-Professional/Templates">Templates</a> 
+<a href="https://github.com/Reporting-Analytics-Professional/Presentations">Presentations</a> 
 </h1>
