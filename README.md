@@ -4,9 +4,9 @@
 
 The subscription management report is a massive report. While the report features pivot charts and slicers, the data is stored in a separate workbook that houses data for 24 months, resulting in more than 400,000 rows of data. A High-level summary of this report simplifies the user experience by narrowing down the range from 24 months to a more recent timelime.
 
-| Subscription Management Report | High-Level |
+| Subscription Management | High-Level |
 |--- | --- |
-| ![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg) | ![Subscription Management Report]() 
+|  ![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg) | The High-Level version of this report relies on the GETPIVOTDATA excel function in additional to UNIQUE and Filter.   ![Subscription Management Report](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/SM%20High-Level.jpg) |
 
 ### Department Stats by Skill
 
