@@ -6,7 +6,7 @@ The subscription management report is a massive report. While the report feature
 
 | Subscription Management | High-Level |
 |--- | --- |
-| ![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg) | The High-Level version of this report relies on the GETPIVOTDATA excel function in additional to UNIQUE and Filter.  ![Subscription Management Report](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/SM%20High-Level.jpg) |
+| ![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg) | The High-Level version of this report relies on the GETPIVOTDATA, UNIQUE and Filter excel functions. ![Subscription Management Report](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/SM%20High-Level.jpg) |
 
 ### Department Stats by Skill
 
