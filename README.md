@@ -2,6 +2,12 @@
 
 ### Subscription Management Report:
 
-The subscription management report is a massive report. While the report features pivot charts and slicers, the data is stored in a separate workbook that houses data for 24 months, resulting in more than 40,000 rows of data.
+The subscription management report is a massive report. While the report features pivot charts and slicers, the data is stored in a separate workbook that houses data for 24 months, resulting in more than 400,000 rows of data. A High-level summary of this report simplifies the user experience by narrowing down the range from 24 months to a more recent timelime.
 
 ![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg)
+
+### Department Stats by Skill
+
+By exporting data directly from the Automatic Call Distributor (ACD), The Department Stats by Skill report shows the department's performance stats by country and then broken out by skill. Each skill shows data relative to the country and week ending selections from the available slicers.
+
+![Split Skill Stats](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Split%20SKill%20Stats.png)
